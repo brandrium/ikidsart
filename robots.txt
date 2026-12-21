@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://ikidsart.brandrium.kr/sitemap.xml
+
+#DaumWebMasterTool:56c5f63b04f014aec26b2b5094cee2551fbbe9fd0c03101f1e3ef21df9159039:ANvGM16H7lreemQleAEgWQ==
