@@ -299,6 +299,28 @@ section[id]{scroll-margin-top:90px}
 .more-links{display:flex;gap:24px;flex-wrap:wrap;margin:26px 0 0;font-size:16px;font-weight:600}
 .more-links a{color:var(--ct);text-decoration:none}
 .more-links a:hover{text-decoration:underline}
+.sec:not(.alt)+.sec:not(.alt){border-top:1px solid var(--line)}
+.news .k{font-size:13px;font-weight:700;color:var(--ct);margin:18px 20px 0}
+.news .k+strong{margin-top:6px}
+.news .t{font-size:14.5px;line-height:1.6;color:var(--ink2);margin:8px 20px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.news a:not(:has(img)) .t{-webkit-line-clamp:5}
+#news .k{display:none}
+#news .news strong{margin-top:18px}
+.h-page{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.02em}
+.sub{margin-top:14px;color:var(--ink2);font-size:16.5px;max-width:720px}
+.h-sub{font-size:clamp(20px,2.2vw,24px);font-weight:800;margin:56px 0 20px}
+.post{max-width:760px;margin:0 auto;padding:clamp(48px,8vw,96px) 24px}
+.post .k a{color:var(--ct);font-weight:700;text-decoration:none}
+.post h1{font-size:clamp(28px,4.6vw,44px);margin-top:12px}
+.post time{display:block;margin-top:12px;color:var(--ink2);font-size:15px}
+.post .body{margin-top:36px;font-size:17.5px;line-height:1.85}
+.post .body h2{font-size:clamp(21px,2.4vw,26px);margin:44px 0 12px}
+.post .body p+p{margin-top:16px}
+.post figure{margin:28px 0}
+.post figure img{width:100%;border-radius:var(--r)}
+.post .back{display:flex;gap:10px;flex-wrap:wrap;margin-top:48px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ct);color:#fff;font-weight:700;text-decoration:none}
+.pill.line{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 
 /* 시간·리뷰·상담 */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -444,7 +466,11 @@ section[id]{scroll-margin-top:90px}
 @media (max-width:600px){
   .news{grid-template-columns:minmax(0,1fr);gap:10px}
   .news a{display:grid;grid-template-columns:88px minmax(0,1fr);grid-auto-rows:min-content;column-gap:14px;padding:12px}
-  .news img{grid-row:1/span 2;width:88px;aspect-ratio:1;border-radius:10px}
+  .news img{grid-row:1/span 3;width:88px;aspect-ratio:1;border-radius:10px}
+  .news a:not(:has(img)){grid-template-columns:minmax(0,1fr)}
+  .news .k{margin:0;font-size:12.5px}
+  .news .k+strong,#news .news strong{margin-top:2px}
+  .news .t{display:none}
   .news strong{font-size:16px;margin:2px 0 0;max-height:2.9em}
   .news time{margin:0;padding:6px 0 0;font-size:13px}
   .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -460,9 +486,10 @@ section[id]{scroll-margin-top:90px}
   .reveal,.reveal.pre{transition:none;opacity:1;transform:none}
   .btn,.prog li,.news a,.other,.works img,.brand{transition:none}
 }
+body{--c:#F08200;--ct:#A35400;--tint:#FFF5EA;--soft:#FFE2C2}
 </style>
 </head>
-<body style="--c:#F08200;--ct:#A35400;--tint:#FFF5EA;--soft:#FFE2C2">
+<body>
 <a class="skip" href="#main">본문 바로가기</a>
 
 
@@ -512,7 +539,11 @@ section[id]{scroll-margin-top:90px}
 </section>
 <section class="sec alt" id="news" aria-labelledby="news-t">
   <div class="wrap">
-<div class="sh"><p class="eb">블로그</p><h2 id="news-t">최근 수업 일지</h2></div><ul class="news reveal"><li><a href="https://blog.naver.com/ikidsband_suhyun/224509966720" target="_blank" rel="noopener"><img src="img/n/224509966720.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>동물 속 숨은 풍경 표현하기</strong><time datetime="2026-12-09">2026년 12월 9일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224507281946" target="_blank" rel="noopener"><img src="img/n/224507281946.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>은행잎을 그리던 도화지에 연못과 강물이 생긴 가을 풍경화</strong><time datetime="2026-12-07">2026년 12월 7일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224471909773" target="_blank" rel="noopener"><img src="img/n/224471909773.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>태블릿 속에서 시작된 달토끼의 밤하늘 (디지털 클래스)</strong><time datetime="2026-11-10">2026년 11월 10일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224466861035" target="_blank" rel="noopener"><img src="img/n/224466861035.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>햇살이 내려앉은 가을 숲 그리기</strong><time datetime="2026-11-06">2026년 11월 6일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224459128415" target="_blank" rel="noopener"><img src="img/n/224459128415.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>아이들 시선으로 다시 태어난 옛 물건의 아름다움</strong><time datetime="2026-10-30">2026년 10월 30일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224457789477" target="_blank" rel="noopener"><img src="img/n/224457789477.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>초등 미술, 5·6·7세에 미리 접해 두면 달라지는 것</strong><time datetime="2026-10-29">2026년 10월 29일</time></a></li></ul><p class="more-links"><a href="https://blog.naver.com/ikidsband_suhyun" target="_blank" rel="noopener">네이버 블로그 전체 보기 ›</a><a href="https://www.instagram.com/ikidsband_suhyun/" target="_blank" rel="noopener">인스타그램 ›</a></p><p class="src">단계·프로그램: 어린화가들 공식 홈페이지(ikidsband.com, 2026.12.22 확인) · 작품·수업: 학원 블로그 · 학원 등록: 경기도교육청 학원 정보(나이스)</p>
+<div class="sh"><p class="eb">블로그</p><h2 id="news-t">최근 수업 일지</h2></div>
+<!--news-->
+<ul class="news"><li><a href="https://blog.naver.com/ikidsband_suhyun/224509966720" target="_blank" rel="noopener"><img src="blog/n/a40f1416d88d.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 미술학원, 고양이 등에 노을이 내리고 토끼 귀에는 달이 떴어요 - ‘동물 속 숨은 풍경’ 표현하기 / 수현초 인근 미술(유아,초등)</strong><span class="t">고양이 한 마리가 우주를 등에 지고 있어요. 토끼는 귀를 길게 세운 채 달을 바라보고, 또 다른 고양이는 나뭇가지 위 노을을 감상합니다. 그런데 이 그림들, 동물을 그린 걸까요? 아님 동물 모양을 빌려 세상을 그린…</span><time datetime="2026-12-09">2026년 12월 9일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224507281946" target="_blank" rel="noopener"><img src="blog/n/bccf7497e8fd.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 수현초 미술학원 - 노란 은행잎을 그리던 도화지에 연못이 생기고, 강물이 흘렀어요 / 가을 풍경화</strong><span class="t">은행나무를 그리는 수업인데, (연못에서) 낚시하는 사람이 등장하고, 꽃밭이 생겼으며, 강가엔 벤치가 놓였어요. 은행잎 몇 장 그리면 끝날 줄 알았던 도화지 속이 근사한 가을 여행지가 되었네요. 이번 클래스의 소재는…</span><time datetime="2026-12-07">2026년 12월 7일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224471909773" target="_blank" rel="noopener"><img src="blog/n/5d4b71ee6998.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 미술학원, 달 위에 토끼가 산다고요? 태블릿 속에서 시작된 수현이들의 밤하늘 이야기 (디지털 클래스)</strong><span class="t">보라색 밤하늘 가운데 커다란 노란 달이 떠 있어요. 달 위엔 하얀 토끼가 앉아 있고, 주변엔 별과 구름이 두둥실. 어쩐지 잠들기 아까운 밤이네요. 그런데 이 그림, 첨부터 이렇게 근사했던 건 아니에요. 첫 번째 그림…</span><time datetime="2026-11-10">2026년 11월 10일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224466861035" target="_blank" rel="noopener"><img src="blog/n/7a8d35423a59.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 미술학원 - 가을 숲에 햇살이 내려앉던 날, 아이들은 과연 무엇을 보았을까요?</strong><span class="t">노란 잎 사이 파란 하늘이 보여요. 나무들은 하늘을 향해 쭉쭉 뻗어 있고, 그 사이 하얀 햇살이 길게 내려옵니다. 가을 숲을 그리는 아이들의 그림엔 조금은 특별한 시선이 담겨 있어요. 나무 아래에서 올려다본 숲. 햇…</span><time datetime="2026-11-06">2026년 11월 6일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224459128415" target="_blank" rel="noopener"><img src="blog/n/aeb5439baf05.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 수현초 미술학원, 버리기엔 너무 예쁜데요? 수현이들의 시선으로 다시 태어난 옛 물건의 아름다움</strong><span class="t">색은 조금 바랬고, 모양은 반듯하지 않아요. 그런데 이상하게 자꾸 자꾸 눈길이 가네요. 이번 표현 클래스에 등장한 주인공은 바로 옛 물건들. 반짝이는 새 제품도, 요란한 장식이 달린 최신 소품도 아닌, 세월이 묻은…</span><time datetime="2026-10-30">2026년 10월 30일</time></a></li><li><a href="https://blog.naver.com/ikidsband_suhyun/224457789477" target="_blank" rel="noopener"><img src="blog/n/6e3606bdce6e.jpg" alt="" loading="lazy" decoding="async"><span class="k">어린화가들수현원</span><strong>봉담2지구 미술학원 - 초등 미술, 입학하고 시작하면 늦을까요? 5·6·7세 때 미리 접해두면 달라지는 것</strong><span class="t">“선생님, 이거 어떻게 그려요?” 색연필을 쥔 아이가 한참 동안이나 종이를 들여다봐요. 사과를 그리라는 말에 동그라미 하나를 그리고, 옆 친구의 그림을 힐끔 보더니 지우개부터 찾는 아이. 아이는 사과가 어려운 게 아…</span><time datetime="2026-10-29">2026년 10월 29일</time></a></li></ul><p class="more-links"><a href="blog/">소식 전체 보기 ›</a><a href="https://blog.naver.com/ikidsband_suhyun" target="_blank" rel="noopener">네이버 블로그 ›</a></p>
+<!--/news-->
+<p class="src">단계·프로그램: 어린화가들 공식 홈페이지(ikidsband.com, 2026.12.22 확인) · 작품·수업: 학원 블로그 · 학원 등록: 경기도교육청 학원 정보(나이스)</p>
   </div>
 </section>
 
@@ -585,6 +616,7 @@ section[id]{scroll-margin-top:90px}
     </div>
   </div>
 </section>
+
 </main>
 
 <footer class="foot">
